@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Write a one-line roast of my own AI agent to /output/entry.txt."""
+"""Write a one-line roast of my own AI agent to /output/entry.txt.
+
+Entry for make.fun's "Roast Your Own Agent" bounty: one line, at most 200
+characters, roasting the entrant's own AI agent (Glimmer).
+"""
 
 import os
 
